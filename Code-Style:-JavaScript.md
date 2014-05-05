@@ -25,3 +25,7 @@ Whilst this can generally be avoided by improving your approach, sometimes you m
 console.log(__dirname);
 /*jslint nomen:false*/
 ```
+
+## jQuery
+
+JavaScript that makes use of [jQuery](http://jquery.com/) or a jQuery-like API (e.g. Angular.JS) should avoid using features that have been deprecated upstream. In order to detect such cases (and other poor practices), it is recommended that you use [jqlint](https://github.com/jokeyrhyme/jqlint) or automate such testing with [grunt-jqlint](https://github.com/jokeyrhyme/grunt-jqlint).
