@@ -19,16 +19,31 @@ Some of our projects are developed using Vagrant. Benefits include:
 
 ## Usage
 
+Note: all `vagrant` commands below assume that your current working directory is `PROJECT_DIR`.
+
 ### Initialisation
 
 ```
-cd PROJECT_DIR
 vagrant up
 ```
 
 Note: the first time you run `vagrant up` it will automatically call `vagrant provision` for you.
 
+#### Ansible "Local Facts"
+
 If the process fails due to undefined variables or missing facts, then refer to the project-specific documentation for more details.
+
+Facts files for Ansible belong in `/etc/ansible/facts.d/` inside the virtual machine. See the "administration" instructions below.
+
+### Administration via SSH
+
+You can connect to the virtual machine with `vagrant ssh`. From this shell, you should be able to run `vi` or `nano` to edit files.
+
+For example, to configure a fact file:
+```
+vagrant ssh
+sudo vi /etc/ansible/facts.d/myfacts.fact
+```
 
 ### Updating
 
@@ -39,6 +54,5 @@ It is recommended that you re-provision after doing any of the following:
 - making changes to `/etc/ansible/facts.d/bmp.fact`
 
 ```
-cd PROJECT_DIR
 vagrant provision
 ```
