@@ -1,6 +1,6 @@
 ## JSLint
 
-All new JavaScript work should comply with [JSLint](http://jslint.com/). Also, inspired by the [Google JavaScript Style Guide](https://google-styleguide.googlecode.com/svn/trunk/javascriptguide.xml), we use 2 spaces for indenting and alignment, not tabs.
+Your JavaScript code should comply with [JSLint](http://jslint.com/). Also, inspired by the [Google JavaScript Style Guide](https://google-styleguide.googlecode.com/svn/trunk/javascriptguide.xml), we use 2 spaces for indenting and alignment, not tabs.
 
 ### JSLint Options
 
