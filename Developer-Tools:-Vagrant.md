@@ -10,12 +10,8 @@ Some of our projects are developed using Vagrant. Benefits include:
 
 3. install the vbguest plugin: `vagrant plugin install vagrant-vbguest`
 
-4. install [Ansible](http://www.ansible.com/home) using `pip` or `pip2` (requires Python 2.x), for example:
-
-    ```
-    sudo pip install --upgrade ansible
-    ```
-
+4. install [Ansible](http://www.ansible.com/home), perhaps via [homebrew](http://docs.ansible.com/intro_installation.html#latest-releases-via-homebrew-mac-osx)
+ or [pip](http://docs.ansible.com/intro_installation.html#latest-releases-via-pip)
 
 ## Usage
 
