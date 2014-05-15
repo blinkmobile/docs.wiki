@@ -14,4 +14,4 @@ This material is primarily for our staff, but may be of interest to our customer
 
 ### Process
 
-- [Git Flow](/blinkmobile/docs/wiki/Git-Flow)
+- [Git Flow](/blinkmobile/docs/wiki/Process:-Git-Flow)
