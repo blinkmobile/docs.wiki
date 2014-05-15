@@ -6,12 +6,12 @@ This material is primarily for our staff, but may be of interest to our customer
 
 ### Code Style
 
-- [JavaScript](Code-Style:-JavaScript)
+- [JavaScript](/blinkmobile/docs/wiki/Code-Style:-JavaScript)
 
 ### Developer Tools
 
-- [Vagrant](Developer-Tools:-Vagrant)
+- [Vagrant](/blinkmobile/docs/wiki/Developer-Tools:-Vagrant)
 
 ### Process
 
-- [Git Flow](Git-Flow)
+- [Git Flow](/blinkmobile/docs/wiki/Git-Flow)
