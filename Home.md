@@ -7,6 +7,7 @@ This material is primarily for our staff, but may be of interest to our customer
 ### Code Style
 
 - [JavaScript](/blinkmobile/docs/wiki/Code-Style:-JavaScript)
+- [PHP](/blinkmobile/docs/wiki/Code-Style:-PHP)
 - [Ruby](/blinkmobile/docs/wiki/Code-Style:-Ruby)
 
 ### Developer Tools
