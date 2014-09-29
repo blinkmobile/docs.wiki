@@ -1,0 +1,1 @@
+There is a great article describing Git branching strategies, and comparing Git Flow to strategies developed by GitHub and GitLab: https://about.gitlab.com/2014/09/29/gitlab-flow/
