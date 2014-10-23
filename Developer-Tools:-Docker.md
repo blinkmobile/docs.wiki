@@ -1,0 +1,37 @@
+An increasing portion of our service projects are best developed and executed within a Docker container environment. This guide covers basic installation and usage to get you started.
+
+## Installation
+
+[Docker](https://github.com/docker/docker) is a Linux-native technology. If you are using Linux with a sufficiently modern kernel, then you should be able to install and use it directly.
+
+[Boot2Docker](https://github.com/boot2docker/boot2docker) is a tool that provides Docker by first running Linux within a VirtualBox virtual machine. Use this if you use OS X or Windows.
+
+## Tips
+
+### Boot2Docker hostname
+
+1. `boot2docker config | grep LowerIP`: for our purposes, this is the IP address where Docker will expose ports
+
+2. add an entry to your `/etc/hosts` file for this IP address, e.g:
+
+```
+192.168.59.103 boot2docker
+```
+
+### Boot2Docker forwarding ports
+
+With pure Docker, you can access a service on a forwarded port (e.g. 8080:80, port 8080 outside and port 80 inside the container) by connecting to localhost (e.g. localhost:8080).
+
+However, if you are using Boot2Docker, you'll need to use the IP address of the virtual machine instead of localhost. If you use the hostname tip, then you should connect to boot2docker:8080 (for example).
+
+### Boot2Docker running out of space
+
+The virtual machine created by Boot2Docker is only allocated 20GB of storage, which can fill up depending on your usage.
+
+To clear out unused containers and unused images, run the following:
+
+```sh
+docker rm $(docker ps -q -f status=exited)
+docker rmi $(docker images -q -f dangling=true)
+```
+
