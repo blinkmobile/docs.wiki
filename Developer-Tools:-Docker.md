@@ -20,9 +20,9 @@ An increasing portion of our service projects are best developed and executed wi
 
 ### Boot2Docker forwarding ports
 
-With pure Docker, you can access a service on a forwarded port (e.g. 8080:80, port 8080 outside and port 80 inside the container) by connecting to localhost (e.g. localhost:8080).
+With pure Docker, you can access a service on a forwarded port (e.g. 8080:80, port 8080 outside and port 80 inside the container) by connecting to localhost (e.g. `localhost:8080).
 
-However, if you are using Boot2Docker, you'll need to use the IP address of the virtual machine instead of localhost. If you use the hostname tip, then you should connect to boot2docker:8080 (for example).
+However, if you are using Boot2Docker, you'll need to use the IP address of the virtual machine instead of localhost. If you use the hostname tip, then you should connect to `boot2docker:8080` (for example).
 
 ### Boot2Docker running out of space
 
