@@ -31,7 +31,7 @@ The virtual machine created by Boot2Docker is only allocated 20GB of storage, wh
 To clear out unused containers and unused images, run the following:
 
 ```sh
-docker rm $(docker ps -q -f status=exited)
-docker rmi $(docker images -q -f dangling=true)
+docker rm $(docker ps -q -a -f status=exited)
+docker rmi $(docker images -q -a -f dangling=true)
 ```
 
