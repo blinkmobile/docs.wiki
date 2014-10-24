@@ -10,7 +10,7 @@ An increasing portion of our service projects are best developed and executed wi
 
 ### Boot2Docker hostname
 
-1. `boot2docker config | grep LowerIP`: for our purposes, this is the IP address where Docker will expose ports
+1. `boot2docker config | grep LowerIP`: for our purposes, this is the IP address where Docker will begin exposing forwarded ports
 
 2. add an entry to your `/etc/hosts` file for this IP address, e.g:
 
