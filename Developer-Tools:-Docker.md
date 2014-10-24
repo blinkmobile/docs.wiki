@@ -35,3 +35,16 @@ docker rm $(docker ps -q -a -f status=exited)
 docker rmi $(docker images -q -a -f dangling=true)
 ```
 
+### Shell initialisation: `~/.zshrc` or `~/.bashrc`
+
+If you put this in your shell initialisation file, you won't have to worry about setting the necessary environment variables.
+
+```sh
+if whence docker > /dev/null; then
+  if whence boot2docker > /dev/null; then
+    $(boot2docker shellinit)
+  fi
+fi
+```
+
+Note: this will output a harmless error if the Boot2Docker VM is not running, which I consider a nice reminder in my very first shell of the morning to run `boot2docker up`.
