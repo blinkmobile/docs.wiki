@@ -24,7 +24,23 @@
 
 1. delete any local and remote tags matching the tag you want to use (if any)
 
-2. `git tag -s {TAG} {COMMIT} -m {MESSAGE}` where you might just use the tag as the message
+2. `$(gpg-agent --daemon)` to start the GPG Agent convenience process (facilitates entry of secrets)
+
+3. `git tag -s {TAG} {COMMIT} -m {MESSAGE}` where you might just use the tag as the message
+
+    - use  your Keybase password when prompted for your GPG secret
+
+4. `git push && git push --tags`
 
 - when sharing this with your team members, tell them the tag's commit hash and your Keybase username
 
+## Verifying a Signed Tag
+
+1. make sure you have imported your team members' public keys: `keybase track -l {USERNAME}`
+
+2. `git tag -v {TAG}`
+
+## Further Reading
+
+- http://git-scm.com/docs/git-tag
+- http://mikegerwitz.com/papers/git-horror-story
