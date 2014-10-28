@@ -42,6 +42,10 @@
 
 2. `git tag -v {TAG}`
 
+3. confirm that the commit hash and the signature are as expected
+
+    - if you have not explicitly trusted the signature, then you may receive a warning about this
+
 ## Further Reading
 
 - http://git-scm.com/docs/git-tag
