@@ -24,7 +24,9 @@
 
 1. delete any local and remote tags matching the tag you want to use (if any)
 
-2. `$(gpg-agent --daemon)` to start the GPG Agent convenience process (facilitates entry of secrets)
+2. `eval $(gpg-agent --daemon)` to start the GPG Agent convenience process (facilitates entry of secrets)
+
+    - you could add this to your shell init script for increased convenience
 
 3. `git tag -s {TAG} {COMMIT} -m {MESSAGE}` where you might just use the tag as the message
 
