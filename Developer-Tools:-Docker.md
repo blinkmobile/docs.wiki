@@ -2,9 +2,11 @@ An increasing portion of our service projects are best developed and executed wi
 
 ## Installation
 
-[Docker](https://github.com/docker/docker) is a Linux-native technology. If you are using Linux with a sufficiently modern kernel, then you should be able to install and use it directly.
+[Docker](https://github.com/docker/docker) is a Linux-native technology, that makes Linux containers easier to use. If you are using Linux with a sufficiently modern kernel, then you should be able to install and use it directly.
 
 [Boot2Docker](https://github.com/boot2docker/boot2docker) is a tool that provides Docker by first running Linux within a VirtualBox virtual machine. Use this if you use OS X or Windows.
+
+[Fig](http://www.fig.sh/) is a tool that makes Docker easier to use. It allows services and their inter-dependencies to be defined, so that multiple containers can be managed with a few commands.
 
 ## Tips
 
