@@ -37,6 +37,17 @@ docker rm $(docker ps -q -a -f status=exited)
 docker rmi $(docker images -q -a -f dangling=true)
 ```
 
+#### allocate more space for Boot2Docker
+
+These steps will destroy all images and containers!
+
+```sh
+boot2docker delete
+boot2docker init -s 20000
+```
+
+- the default size is 20000 (20GB), but you can change that number to anything you like
+
 ### Shell initialisation: `~/.zshrc` or `~/.bashrc`
 
 If you put this in your shell initialisation file, you won't have to worry about setting the necessary environment variables.
