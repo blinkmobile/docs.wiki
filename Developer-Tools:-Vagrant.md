@@ -17,13 +17,14 @@ Some of our projects are developed using Vagrant. Benefits include:
 
 Note: all `vagrant` commands below assume that your current working directory is `PROJECT_DIR`.
 
-### Initialisation
+### Project Initialisation
 
-```
-vagrant up
-```
+1. `vagrant up --no-provision`
 
-Note: the first time you run `vagrant up` it will automatically call `vagrant provision` for you.
+2. configure any local fact files (see below) if necessary
+
+3. `vagrant provision`
+
 
 #### Ansible "Local Facts"
 
