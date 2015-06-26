@@ -1,6 +1,8 @@
 ## JIRA: Versions and Releases
 
 
+### Issues, New Version and the "next" Version
+
 1. JIRA: Projects (top-nav) -> the desired project
 
 2. JIRA: Agile sidebar -> Releases
@@ -29,3 +31,10 @@
   and Moving the Unresolved Issues to the "next" version
 
 Now there's a new "x.x.x" Version, and it only has Resolved Issues. Any Unresolved Issues have been bumped to the "next" Version.
+
+
+### Change Log
+
+1. JIRA: Projects (top-nav) -> the desired project
+
+2. JIRA: Agile sidebar -> Releases -> (status: Released) -> vx.x.x
