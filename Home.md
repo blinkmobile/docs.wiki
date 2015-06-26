@@ -22,3 +22,4 @@ This material is primarily for our staff, but may be of interest to our customer
 - [Semantic Versioning](/blinkmobile/docs/wiki/Process:-Semantic-Versioning) (and Shifted Semanted Versioning)
 - [Signed Git Tags](/blinkmobile/docs/wiki/Process:-Signed-Git-Tags)
 - [Updating CDN](/blinkmobile/docs/wiki/Process:-Updating-CDN)
+- [JIRA, Versions, Releases](/blinkmobile/docs/wiki/Process:-JIRA-Versions-Releases)
