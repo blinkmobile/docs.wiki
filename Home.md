@@ -21,3 +21,4 @@ This material is primarily for our staff, but may be of interest to our customer
 - [Git Flow](/blinkmobile/docs/wiki/Process:-Git-Flow)
 - [Semantic Versioning](/blinkmobile/docs/wiki/Process:-Semantic-Versioning) (and Shifted Semanted Versioning)
 - [Signed Git Tags](/blinkmobile/docs/wiki/Process:-Signed-Git-Tags)
+- [Updating CDN](/blinkmobile/docs/wiki/Process:-Updating-CDN)
