@@ -1,4 +1,4 @@
-# Process: Updating our CDN
+## Updating our CDN
 
 Start by checking out (or updating) a local copy of our CDN Git project.
 
