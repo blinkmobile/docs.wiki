@@ -1,10 +1,12 @@
 ## CSS
 
+
 ## BEM: Block-Element-Modifier
 
-
 - https://bem.info/
+
 - https://bem.info/method/definitions/
+
 - https://bem.info/articles/learning-to-love-bem/
 
     - all of our block names should have 1 hyphen for BlinkMobile namespacing, e.g. `.bm-block`
