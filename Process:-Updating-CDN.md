@@ -28,7 +28,7 @@ Now the Git project for the CDN is up to date.
 
 - run this over and over until it finishes without errors
 
-- double-check that a real run will strictly change the files you expect
+- double-check that changes are restricted to the files you expect
 
 Now the CDN is up to date, and the new files are public.
 
