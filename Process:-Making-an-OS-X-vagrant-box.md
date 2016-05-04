@@ -1,4 +1,4 @@
-# Process: Making an OS X vagrant box
+# Process: Making an OS X Vagrant Box
 
 
 ## A: run OSX on OSX via VirtualBox (from the host)
