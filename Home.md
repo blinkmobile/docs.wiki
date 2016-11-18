@@ -1,8 +1,15 @@
 Welcome to our GitHub wiki.
 
+
 ## Blink Mobile staff
 
 This material is primarily for our staff, but may be of interest to our customers.
+
+
+### Code Suggestions
+
+- [JavaScript](/blinkmobile/docs/wiki/Suggestions:-JavaScript) (Node.js and front-end)
+
 
 ### Code Style
 
@@ -13,10 +20,12 @@ This material is primarily for our staff, but may be of interest to our customer
 - [PHP](/blinkmobile/docs/wiki/Code-Style:-PHP)
 - [Ruby](/blinkmobile/docs/wiki/Code-Style:-Ruby)
 
+
 ### Developer Tools
 
 - [Docker](/blinkmobile/docs/wiki/Developer-Tools:-Docker)
 - [Vagrant](/blinkmobile/docs/wiki/Developer-Tools:-Vagrant)
+
 
 ### Process
 
