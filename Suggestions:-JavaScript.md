@@ -9,7 +9,7 @@
 
 -   Consider keeping integration functions (e.g. network requests, libraries) separate from processing functions (e.g. transformations, data traversal) in order to make them easier to test
 
--   Consider writing automated tests with one of the following test frameworks or similar: [ava](https://github.com/avajs/ava), [jest](https://github.com/facebook/jest), [mocha](https://github.com/mochajs/mocha)
+-   Consider writing automated tests with one of the following test frameworks or similar: [ava](https://github.com/avajs/ava), [jest](https://github.com/facebook/jest), [mocha](https://github.com/mochajs/mocha), [tape](https://github.com/substack/tape)
 
 
 ## Convenient HTTP Requests
