@@ -6,7 +6,7 @@ Welcome to our GitHub wiki.
 This material is primarily for our staff, but may be of interest to our customers.
 
 
-### Code Suggestions
+### Suggestions
 
 - [JavaScript](/blinkmobile/docs/wiki/Suggestions:-JavaScript) (Node.js and front-end)
 
