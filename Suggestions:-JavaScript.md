@@ -26,6 +26,10 @@ Here are our favourite ways of making HTTP requests with JavaScript:
 
 ## See Also
 
+-   [Node.js best practices from RisingStack](https://blog.risingstack.com/node-js-best-practices/)
+
+-   [Node.js best practices from Heroku](https://devcenter.heroku.com/articles/node-best-practices)
+
 -   [awesome list of JavaScript resources](https://github.com/sorrycc/awesome-javascript)
 
 -   [awesome list of awesome lists](https://github.com/sindresorhus/awesome)
