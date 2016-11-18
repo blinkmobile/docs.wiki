@@ -1,1 +1,31 @@
-_placeholder_
+# Suggestions: JavaScript
+
+
+## Maintainability, Sustainability
+
+-   Extract shared logic out into separate files, and use a module system so that you can `require()` as needed
+
+-   Keep credentials and other environment variables out of your code. See [dotenv](https://github.com/motdotla/dotenv) or similar approaches
+
+-   Consider keeping integration functions (e.g. network requests, libraries) separate from processing functions (e.g. transformations, data traversal) in order to make them easier to test
+
+-   Consider writing automated tests with one of the following test frameworks or similar: [ava](https://github.com/avajs/ava), [jest](https://github.com/facebook/jest), [mocha](https://github.com/mochajs/mocha)
+
+
+## Convenient HTTP Requests
+
+Here are our favourite ways of making HTTP requests with JavaScript:
+
+-   browser: [`fetch()`](https://developer.mozilla.org/en/docs/Web/API/Fetch_API) (built-in)
+
+-   Node.js: [node-fetch](https://github.com/bitinn/node-fetch) (like browsers' `fetch()`)
+
+-   both (isomorphic): [got](https://github.com/sindresorhus/got), [request](https://github.com/request/request)
+
+
+
+## See Also
+
+-   [awesome list of JavaScript resources](https://github.com/sorrycc/awesome-javascript)
+
+-   [awesome list of awesome lists](https://github.com/sindresorhus/awesome)
