@@ -24,6 +24,11 @@ Here are our favourite ways of making HTTP requests with JavaScript:
 
 
 
+## Front-End
+
+-   use hash-based routing in Cordova / webview apps, and [consider using hash-based routing for web apps, too](http://jamesknelson.com/push-state-vs-hash-based-routing-with-react-js/)
+
+
 ## See Also
 
 -   [Node.js best practices from RisingStack](https://blog.risingstack.com/node-js-best-practices/)
