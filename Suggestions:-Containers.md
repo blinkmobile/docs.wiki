@@ -1,6 +1,13 @@
 # Suggestions: Containers
 
 
+## Images and Revisions
+
+-   to help list revisions in order, use a [monotonic increasing](value) like a timestamp, or use [SemVer](http://semver.org/)
+
+    -   if you use a hash, then it'll be that much harder for a human to browse the revisions list
+
+
 ## Processes and Process Management
 
 -   avoid concurrent processes within the one container
