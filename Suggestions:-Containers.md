@@ -9,6 +9,10 @@
 
     - consider something like "BRANCH-TIMESTAMP-COMMIT" for unreleased experimental revisions
 
+-   it is common practice to have multiple revision tags pointing to the same version of a container image
+
+    - e.g. revisions "2", "2.4", and "2.4.5" all point to the same one so that consumers can indicate their risk appetite
+
 
 ## Processes and Process Management
 
