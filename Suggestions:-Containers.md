@@ -1,6 +1,13 @@
 # Suggestions: Containers
 
 
+## Configuration and Environments
+
+-   consider adopting some (or all) ideas from [The Autopilot Pattern](http://autopilotpattern.io/)
+
+    -   especially if you are already using [consul](https://github.com/hashicorp/consul) or [etcd](https://github.com/coreos/etcd) for configuration management
+
+
 ## Images and Revisions
 
 -   to assist those times when a human needs to browse the list of available revisions:
