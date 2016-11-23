@@ -11,6 +11,8 @@
 
     -   keeping your process alive is not the container's job, it's the outer container engine's job
 
+    -   process launchers can also interfere with the container engine's ability to stop a container
+
 -   ensure that your process (eventually) honours signals from the container engine
 
     -   especially if you are [trapping signals to customise behaviour](https://medium.com/@gchudnov/trapping-signals-in-docker-containers-7a57fdda7d86)
