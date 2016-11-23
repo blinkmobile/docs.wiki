@@ -7,7 +7,7 @@
 
     - use [SemVer](http://semver.org/) for revisions with an associated SemVer `git` tag and/or release notes
 
-    - consider something like `BRANCH-TIMESTAMP-COMMIT` for unreleased experimental revisions
+    - consider something like "BRANCH-TIMESTAMP-COMMIT" for unreleased experimental revisions
 
 
 ## Processes and Process Management
