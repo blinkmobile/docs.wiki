@@ -1,0 +1,16 @@
+# Suggestions: Containers
+
+
+## Processes and Process Management
+
+-   avoid concurrent processes within the one container
+
+    -   run multiple containers instead if you need to make better use of system resources
+
+-   process launchers like [forever](https://github.com/foreverjs/forever) or [pm2](https://github.com/Unitech/pm2) aren't necessary within your container
+
+    -   keeping your process alive is not the container's job, it's the outer container engine's job
+
+-   ensure that your process (eventually) honours signals from the container engine
+
+    -   especially if you are [trapping signals to customise behaviour](https://medium.com/@gchudnov/trapping-signals-in-docker-containers-7a57fdda7d86)
