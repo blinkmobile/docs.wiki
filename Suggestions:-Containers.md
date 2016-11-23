@@ -3,9 +3,11 @@
 
 ## Images and Revisions
 
--   to help list revisions in order, use a [monotonic increasing](https://en.wiktionary.org/wiki/monotonic_increasing) value like a timestamp, or use [SemVer](http://semver.org/)
+-   to assist those times when a human needs to browse the list of available revisions:
 
-    -   if you use a hash, then it'll be that much harder for a human to browse the revisions list
+    - use [SemVer](http://semver.org/) for revisions with an associated SemVer `git` tag and/or release notes
+
+    - consider something like `BRANCH-TIMESTAMP-COMMIT` for unreleased experimental revisions
 
 
 ## Processes and Process Management
