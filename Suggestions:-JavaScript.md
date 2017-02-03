@@ -15,6 +15,8 @@
 
 -   Consider writing automated tests with one of the following test frameworks or similar: [ava](https://github.com/avajs/ava), [jest](https://github.com/facebook/jest), [mocha](https://github.com/mochajs/mocha), [tape](https://github.com/substack/tape)
 
+-   Lint your code for common mistakes and anti-patterns by using [ESLint](http://eslint.org) with its [recommended rules](http://eslint.org/docs/user-guide/configuring#using-eslintrecommended) at a minimum
+
 
 ## Convenient HTTP Requests
 
