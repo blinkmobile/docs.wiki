@@ -3,6 +3,10 @@
 
 ## Maintainability, Sustainability
 
+-   Write code in [strict mode](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Strict_mode) by having `'use strict'` at the top of your script file
+
+    -   Note that code `import`ed in ES2015 is always interpreted as strict-mode
+
 -   Extract shared logic out into separate files, and use a module system so that you can `require()` as needed
 
 -   Keep credentials and other environment variables out of your code. See [dotenv](https://github.com/motdotla/dotenv) or similar approaches
