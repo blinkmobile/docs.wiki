@@ -1,6 +1,20 @@
+## Suggestions
+
+We highly encourage familiarity with [our JavaScript Suggestions](https://github.com/blinkmobile/docs/wiki/Suggestions:-JavaScript).
+
+
+## Code Style
+
+It is most important for all code in a project to appear as though it were written by the same person, for consistency. In order to facilitate this and avoid needless bike-shedding, there are several ready-to-use code styles that we recommend.
+
+Our preferred style for JavaScript is either [Standard](https://github.com/feross/standard) or [Semi-Standard](https://github.com/Flet/semistandard).
+
+Other alternatives include [Google's JavaScript Style Guide](https://google-styleguide.googlecode.com/svn/trunk/javascriptguide.xml), and [prettier](https://github.com/jlongster/prettier).
+
+
 ## JSLint
 
-Your JavaScript code should comply with [JSLint](http://jslint.com/). Also, inspired by the [Google JavaScript Style Guide](https://google-styleguide.googlecode.com/svn/trunk/javascriptguide.xml), we use 2 spaces for indenting and alignment, not tabs.
+Your JavaScript code should comply with [JSLint](http://jslint.com/). Also, inspired by the , we use 2 spaces for indenting and alignment, not tabs.
 
 ### JSLint Options
 
