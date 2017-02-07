@@ -18,7 +18,7 @@ For convenience, this list is provided in an easy-to-copy-paste Markdown format,
 
 ## Details
 
--   Code is linted
+-   Code is linted (e.g. [ESLint](/blinkmobile/docs/wiki/Code-Style:-JavaScript#eslint))
 
 Linting code helps us avoid common mistakes and anti-patterns
 
