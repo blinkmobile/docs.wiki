@@ -3,6 +3,8 @@ For each individual body of work (e.g. bug-fix, new feature, etc), we have estab
 For convenience, this list is provided in an easy-to-copy-paste Markdown format, below:
 
 ```txt
+### Definition of Done
+
 -   [ ] Code is linted
 -   [ ] Note added to the release notes
 -   [ ] User docs up to date
