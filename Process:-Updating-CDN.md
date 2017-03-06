@@ -10,7 +10,7 @@ Start by checking out (or updating) a local copy of our CDN Git project (find "c
 
 Now the Git project for the CDN is up to date.
 
-4. SSH to EC2 instance that we use for synchronising our CDN
+4. SSH to EC2 instance that we use for synchronising our CDN (both the S3 Bucket and the EC2 are found in us-east-1)
 
 5. `cd ~/cdn-platform-assets`
 
