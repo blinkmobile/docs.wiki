@@ -1,6 +1,6 @@
 ## Updating our CDN
 
-Start by checking out (or updating) a local copy of our CDN Git project.
+Start by checking out (or updating) a local copy of our CDN Git project (find "cdn-platform-assets" amongst our private repositories).
 
 1. make desired additions / removals
 
