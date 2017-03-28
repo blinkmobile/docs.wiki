@@ -6,7 +6,7 @@ Some of our projects are developed using Vagrant. Benefits include:
 
 1. download and install [VirtualBox](https://www.virtualbox.org/)
 
-2. download and install [Vagrant](vagrantup.com)
+2. download and install [Vagrant](https://vagrantup.com)
 
 3. install the vbguest plugin: `vagrant plugin install vagrant-vbguest`
 
