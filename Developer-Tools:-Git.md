@@ -64,7 +64,7 @@
 
 -   see upstream documentation for registering the public part of your SSH identity with your Git Hosting provider
 
-    -   [Atlassian Bitbucket: Add an SSH Key to an ccount](https://confluence.atlassian.com/bitbucket/add-an-ssh-key-to-an-account-302811853.html)
+    -   [Atlassian Bitbucket: Add an SSH Key to an account](https://confluence.atlassian.com/bitbucket/add-an-ssh-key-to-an-account-302811853.html)
 
     -   [GitHub: Adding a new SSH key to your GitHub account](https://help.github.com/articles/adding-a-new-ssh-key-to-your-github-account/)
 
