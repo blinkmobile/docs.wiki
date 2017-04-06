@@ -12,6 +12,13 @@
 -   for private or protected repositories, or where a user will need write access, we recommend using the SSH remote URL (e.g. `git@...` or `ssh://git@...`), which will authenticate using your [SSH](/blinkmobile/docs/wiki/Developer-Tools:-SSH) identity by default
 
 
+### Education and Training
+
+-   [CodeSchool: Try Git](https://www.codeschool.com/courses/try-git)
+
+-   [EggHead.io: Practical Git for Everyday Professional Use](https://egghead.io/courses/practical-git-for-everyday-professional-use)
+
+
 ## Git Clients
 
 -   [git](https://git-scm.com/)
