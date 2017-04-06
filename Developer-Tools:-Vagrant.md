@@ -2,6 +2,7 @@ Some of our projects are developed using Vagrant. Benefits include:
 - development execution environment (for testing, etc) is the same, regardless of the actual hardware or developer preferences
 - dependencies and libraries for the project do not pollute the host system
 
+
 ## Installation
 
 1. download and install [VirtualBox](https://www.virtualbox.org/)
@@ -10,12 +11,13 @@ Some of our projects are developed using Vagrant. Benefits include:
 
 3. install the vbguest plugin: `vagrant plugin install vagrant-vbguest`
 
-4. install [Ansible](http://www.ansible.com/home), perhaps via [homebrew](http://docs.ansible.com/intro_installation.html#latest-releases-via-homebrew-mac-osx)
- or [pip](http://docs.ansible.com/intro_installation.html#latest-releases-via-pip)
+4. if the project-specific documentation requires it, install [Ansible](https://docs.ansible.com/ansible/index.html)
+
 
 ## Usage
 
 Note: all `vagrant` commands below assume that your current working directory is `PROJECT_DIR`.
+
 
 ### Project Initialisation
 
@@ -25,12 +27,34 @@ Note: all `vagrant` commands below assume that your current working directory is
 
 3. `vagrant provision`
 
-
-#### Ansible "Local Facts"
-
 If the process fails due to undefined variables or missing facts, then refer to the project-specific documentation for more details.
 
-Facts files for Ansible belong in `/etc/ansible/facts.d/` inside the virtual machine. See the "administration" instructions below.
+
+### Preparing Fact Files
+
+Please refer to project-specific documentation as to the name and contents of any required Ansible fact files
+
+Ansible fact files are machine-specific or deployment-specific,
+similar to [`.env`](https://www.npmjs.com/package/dotenv) files,
+or environment variables
+
+These Ansible fact files belong in `/etc/ansible/facts.d/` inside the virtual machine
+
+By default,
+Vagrant links your PROJECT_DIR from the "host" to the `/vagrant/` directory within the VM "guest"
+
+As such, here is an example process for customising and installing / updating a fact file:
+
+1.  copy your template fact file to PROJECT_DIR, or otherwise start a fresh one there
+
+2.  customise your fact file: PROJECT_DIR/example.fact (for example)
+
+3.  `vagrant ssh` to conveniently sign-in to the VM guest
+
+4.  `sudo mkdir -p /etc/ansible/facts.d` to ensure the VM guest is ready for a fact file
+
+5.  `sudo cp /vagrant/example.fact /etc/ansible/facts.d/` (with the actual name of your fact file)
+
 
 ### Administration via SSH
 
