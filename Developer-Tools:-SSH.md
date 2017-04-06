@@ -37,15 +37,6 @@
     -   Windows
 
 
-### See Also
-
--   [tmux](https://tmux.github.io/)
-
-    -   use a `tmux` session on the remote, so your work will not be interrupted by a network fault
-
-    -   see [EggHead.io course: Wrangle your terminal with tmux](https://egghead.io/courses/wrangle-your-terminal-with-tmux)
-
-
 ## Troubleshooting
 
 -   review error messages carefully to see if they refer to specific identity files
@@ -53,3 +44,15 @@
 -   ensure that expected / configured identity files exist, and have the correct permissions
 
 -   ensure that the remote `~/.ssh/authorized_keys` for a remote user includes the public key from your selected identity file, and that you are attempting to authenticate as that same remote user
+
+
+## See Also
+
+-   [DigitalOcean: SSH Essentials: Working with SSH Servers, Clients, and Keys](https://www.digitalocean.com/community/tutorials/ssh-essentials-working-with-ssh-servers-clients-and-keys)
+
+-   [tmux](https://tmux.github.io/)
+
+    -   use a `tmux` session on the remote, so your work will not be interrupted by a network fault
+
+    -   see [EggHead.io course: Wrangle your terminal with tmux](https://egghead.io/courses/wrangle-your-terminal-with-tmux)
+
