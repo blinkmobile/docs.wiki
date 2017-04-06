@@ -16,7 +16,7 @@ This material is primarily for our staff, but may be of interest to our customer
 ### Code Style
 
 - [Backbone.js](/blinkmobile/docs/wiki/Code-Style:-Backbone.js)
-- [Cascading Style Sheets](/blinkmobile/docs/wiki/Code-Style:-Cascading Style Sheets)
+- [Cascading Style Sheets](/blinkmobile/docs/wiki/Code-Style:-Cascading-Style-Sheets)
 - [Java](/blinkmobile/docs/wiki/Code-Style:-Java)
 - [JavaScript](/blinkmobile/docs/wiki/Code-Style:-JavaScript) and [JSDoc 3](/blinkmobile/docs/wiki/Code-Style:-JSDoc-3)
 - [PHP](/blinkmobile/docs/wiki/Code-Style:-PHP)
@@ -25,8 +25,9 @@ This material is primarily for our staff, but may be of interest to our customer
 
 ### Developer Tools
 
-- [Docker](/blinkmobile/docs/wiki/Developer-Tools:-Docker)
-- [Vagrant](/blinkmobile/docs/wiki/Developer-Tools:-Vagrant)
+-   [Docker](/blinkmobile/docs/wiki/Developer-Tools:-Docker)
+-   [Git](/blinkmobile/docs/wiki/Developer-Tools:-Git)
+-   [Vagrant](/blinkmobile/docs/wiki/Developer-Tools:-Vagrant)
 
 
 ### Process
