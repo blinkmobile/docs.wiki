@@ -1,0 +1,37 @@
+## SSH Tips
+
+-   you can customise `~/.ssh/config` with useful settings
+
+    -   it is especially useful for defining convenient host aliases, and mapping identity files to hosts
+
+    -   see [Simplify Your Life With an SSH Config File](http://nerderati.com/2011/03/17/simplify-your-life-with-an-ssh-config-file/)
+
+    -   see [@jokeyrhyme's example SSH config](https://github.com/jokeyrhyme/dotfiles/blob/master/config/ssh)
+
+
+## SSH Clients
+
+-   [DropBear](https://matt.ucc.asn.au/dropbear/dropbear.html)
+
+    -   every platform except Windows
+
+    -   SSH implementation favoured by [busybox](https://busybox.net/)
+
+-   [OpenSSH](https://www.openssh.com/)
+
+    -   every platform except Windows
+
+    -   pre-installed on macOS and many Linux distributions
+
+-   [Putty](http://www.putty.org/)
+
+    -   Windows
+
+
+## Troubleshooting
+
+-   review error messages carefully to see if they refer to specific identity files
+
+-   ensure that expected / configured identity files exist, and have the correct permissions
+
+-   ensure that the remote `~/.ssh/authorized_keys` for a remote user includes the public key from your selected identity file, and that you are attempting to authenticate as that same remote user
