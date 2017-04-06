@@ -28,6 +28,15 @@
     -   Windows
 
 
+### See Also
+
+-   [tmux](https://tmux.github.io/)
+
+    -   use a `tmux` session on the remote, so your work will not be interrupted by a network fault
+
+    -   see [EggHead.io course: Wrangle your terminal with tmux](https://egghead.io/courses/wrangle-your-terminal-with-tmux)
+
+
 ## Troubleshooting
 
 -   review error messages carefully to see if they refer to specific identity files
