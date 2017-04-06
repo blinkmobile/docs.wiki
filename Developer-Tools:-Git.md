@@ -9,7 +9,7 @@
 
 -   remote URLs are often either HTTPS (e.g. `https://...`), which we find useful for public, unauthenticated repositories, especially where the user does not need write access
 
--   for private or authenticated repositories, or where a user will need write access, we recommend using the SSH remote URL (e.g. `git@...` or `ssh://git@...`), which will authenticate using your SSH certificate by default
+-   for private or authenticated repositories, or where a user will need write access, we recommend using the SSH remote URL (e.g. `git@...` or `ssh://git@...`), which will authenticate using your [SSH](/blinkmobile/docs/wiki/Developer-Tools:-SSH) identity by default
 
 
 ## Git Clients
@@ -58,3 +58,8 @@
     -   free public and private repositories
 
     -   free and commercial solutions available depending on hosting / support requirements
+
+
+## Troubleshooting
+
+-   for SSH remote URLs, see [our general SSH troubleshooting tips](/blinkmobile/docs/wiki/Developer-Tools:-SSH)
