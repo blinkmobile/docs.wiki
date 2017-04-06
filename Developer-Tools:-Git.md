@@ -60,6 +60,17 @@
     -   free and commercial solutions available depending on hosting / support requirements
 
 
+### SSH Authentication
+
+-   see upstream documentation for registering the public part of your SSH identity with your Git Hosting provider
+
+    -   [Atlassian Bitbucket: Add an SSH Key to an ccount](https://confluence.atlassian.com/bitbucket/add-an-ssh-key-to-an-account-302811853.html)
+
+    -   [GitHub: Adding a new SSH key to your GitHub account](https://help.github.com/articles/adding-a-new-ssh-key-to-your-github-account/)
+
+    -   [GitLab: SSH](https://docs.gitlab.com/ce/ssh/README.html)
+
+
 ## Troubleshooting
 
 -   for SSH remote URLs, see [our general SSH troubleshooting tips](/blinkmobile/docs/wiki/Developer-Tools:-SSH)
