@@ -1,5 +1,14 @@
 ## SSH Tips
 
+-   see upstream documentation for creating a new SSH identity file
+
+    -   [Atlassian Bitbucket Server: Creating SSH keys](https://confluence.atlassian.com/bitbucketserver/creating-ssh-keys-776639788.html)
+
+    -   [GitHub: Generating a new SSH key and adding it to the ssh-agent](https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent/)
+
+    -   [GitLab: SSH](https://docs.gitlab.com/ce/ssh/README.html)
+
+
 -   you can customise `~/.ssh/config` with useful settings
 
     -   it is especially useful for defining convenient host aliases, and mapping identity files to hosts
