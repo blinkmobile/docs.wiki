@@ -16,7 +16,8 @@ Some of our projects are developed using Vagrant. Benefits include:
 
 ## Usage
 
-Note: all `vagrant` commands below assume that your current working directory is `PROJECT_DIR`.
+Note: all `vagrant` commands below assume that your current working directory is `PROJECT_DIR`,
+and must be executed from the host (never within the guest VM).
 
 
 ### Project Initialisation
@@ -51,9 +52,9 @@ As such, here is an example process for customising and installing / updating a 
 
 3.  `vagrant ssh` to conveniently sign-in to the VM guest
 
-4.  `sudo mkdir -p /etc/ansible/facts.d` to ensure the VM guest is ready for a fact file
+4.  GUEST: `sudo mkdir -p /etc/ansible/facts.d` to ensure the VM guest is ready for a fact file
 
-5.  `sudo cp /vagrant/example.fact /etc/ansible/facts.d/` (with the actual name of your fact file)
+5.  GUEST: `sudo cp /vagrant/example.fact /etc/ansible/facts.d/` (with the actual name of your fact file)
 
 
 ### Administration via SSH
@@ -63,7 +64,7 @@ You can connect to the virtual machine with `vagrant ssh`. From this shell, you 
 For example, to configure a fact file:
 ```
 vagrant ssh
-sudo vi /etc/ansible/facts.d/myfacts.fact
+sudo vi /etc/ansible/facts.d/myfacts.fact # GUEST
 ```
 
 ### Updating
