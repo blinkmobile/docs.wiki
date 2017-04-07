@@ -78,3 +78,10 @@ It is recommended that you re-provision after doing any of the following:
 ```
 vagrant provision
 ```
+
+
+### Troubleshooting
+
+-   you may need to `vagrant halt` and `vagrant up --provision` a few times to resolve temporary / random issues
+
+-   ignore Ansible errors marked with "ignoring", these tasks are designed this way and are not actual errors that you should be worried about
